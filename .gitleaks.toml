@@ -1,0 +1,8 @@
+title = "ticketremaster-f allowlist"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "QA artifacts"
+paths = ['''qa-artifacts/''']
